@@ -1,7 +1,7 @@
 """Main application entry point."""
 from rich.panel import Panel
-from src.ui.menu import display_menu, handle_add_task, handle_view_tasks, handle_update_task, handle_toggle_complete, handle_delete_task
-from src.ui.console import console, COLOR_WARNING
+from ui.menu import display_menu, handle_add_task, handle_view_tasks, handle_update_task, handle_toggle_complete, handle_delete_task
+from ui.console import console, COLOR_WARNING
 
 
 def main():

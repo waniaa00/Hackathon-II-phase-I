@@ -1,9 +1,9 @@
 """Menu rendering and navigation."""
 from typing import Optional
 from rich.panel import Panel
-from src.ui.console import console, COLOR_ERROR, COLOR_SUCCESS, COLOR_INFO
-from src.services.task_manager import add_task, get_all_tasks, update_task, toggle_complete, delete_task
-from src.ui.task_display import render_task_table
+from ui.console import console, COLOR_ERROR, COLOR_SUCCESS, COLOR_INFO
+from services.task_manager import add_task, get_all_tasks, update_task, toggle_complete, delete_task
+from ui.task_display import render_task_table
 
 
 def display_menu() -> int:

@@ -1,6 +1,6 @@
 """Task management service with in-memory storage."""
 from typing import Dict, List, Optional
-from src.models.task import Task
+from models.task import Task
 
 
 # Module-level storage

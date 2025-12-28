@@ -1,8 +1,8 @@
 """Task display utilities with Rich tables."""
 from typing import List
 from rich.table import Table
-from src.models.task import Task
-from src.ui.console import console, COLOR_COMPLETED, COLOR_PENDING
+from models.task import Task
+from ui.console import console, COLOR_COMPLETED, COLOR_PENDING
 
 
 def render_task_table(tasks: List[Task]):
